@@ -1,0 +1,41 @@
+Participant Identifier,Ride share usage per week,Avg. Cost ($),Safety (1–5),City,Avg. Minutes,Use Ride Sharing,Tip?,Weather Affects?,Price Affects?,Most Used Service
+1,5,12,4,Chicago,25,Yes,Sometimes,Yes,Yes,Lyft
+2,1,33,2,New York,27,Yes,Yes,Yes,Yes,Uber
+3,3,15,0,Seattle,20,No,No,No,Yes,Uber
+4,6,23,3,Vancouver,10,Yes,Yes,No,Yes,Lyft
+5,4,32,2,Toronto,10,Yes,Yes,Yes,Yes,Uber
+6,2,20,0,Montreal,30,No,No,Yes,Yes,Uber
+7,3,25,0,Seattle,10,No,No,No,Yes,Uber
+8,1,30,0,Los Angeles,12,No,No,No,No,Lyft
+9,7,37,3,Montreal,30,Yes,No,No,Yes,Lyft
+10,0,30,0,Los Angeles,45,No,No,No,No,N/A
+11,1,16,2,Calgary,30,Yes,Yes,No,Yes,Uber
+12,4,35,2,Toronto,19,Yes,No,Yes,No,Lyft
+13,10,22,0,New York,31,No,No,No,Yes,N/A
+14,0,25,0,Seattle,30,No,No,Yes,Yes,Uber
+15,0,28,0,Chicago,24,No,No,Yes,No,Uber
+16,7,22,2,Chicago,11,Yes,No,Yes,Yes,Uber
+17,2,30,3,Vancouver,15,Yes,No,No,Yes,Lyft
+18,0,18,0,Toronto,10,No,No,No,Yes,Lyft
+19,3,25,0,Seattle,14,No,No,Yes,Yes,Uber
+20,2,12,4,Calgary,18,Yes,No,Yes,No,Lyft
+21,5,23,2,Toronto,12,Yes,Sometimes,No,Yes,Uber
+22,7,36,5,Chicago,15,Yes,No,Yes,Yes,Uber
+23,7,33,5,Calgary,30,Yes,Sometimes,No,Yes,Uber
+24,3,50,0,New York,16,No,No,No,Yes,Lyft
+25,1,20,4,Vancouver,19,Yes,Yes,Yes,No,Uber
+26,0,0,0,Los Angeles,25,No,No,Yes,Yes,Uber
+27,4,31,0,Miami,22,No,No,No,Yes,Uber
+28,0,0,0,Montreal,15,No,No,Yes,Yes,N/A
+29,5,24,0,Calgary,19,No,No,Yes,No,Uber
+30,1,18,0,Montreal,10,No,No,No,Yes,Lyft
+31,6,29,3,Vancouver,15,Yes,Yes,No,No,Uber
+32,0,30,0,Ottawa,13,No,No,No,Yes,N/A
+33,4,34,3,Los Angeles,11,Yes,Sometimes,Yes,Yes,Lyft
+34,0,0,0,Montreal,15,No,No,Yes,Yes,N/A
+35,4,25,0,Montreal,22,No,No,Yes,No,Uber
+36,1,14,3,Los Angeles,21,Yes,Yes,No,Yes,Uber
+37,8,21,0,Vancouver,7,No,No,No,No,N/A
+38,6,20,0,Seattle,5,No,No,Yes,Yes,Uber
+39,1,23,4,Miami,24,Yes,Sometimes,No,Yes,Lyft
+40,12,15,0,Toronto,8,No,No,Yes,Yes,Lyft
